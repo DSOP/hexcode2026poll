@@ -1,0 +1,1 @@
+A simple poll webapp for hexcode jam 2026.
